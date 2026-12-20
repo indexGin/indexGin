@@ -24,10 +24,10 @@
 
 <!-- AUTO:STATS:START -->
 <p align="center">
-  <a href="https://github.com/search?q=is%3Apr+author%3AindexGin+is%3Amerged+-user%3AindexGin+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/static/v1?label=Merged+PRs&message=36&color=2ea44f&style=for-the-badge&logo=github&logoColor=white&labelColor=25364a" alt="36 Merged PRs" /></a>
-  <a href="https://github.com/search?q=is%3Apr+author%3AindexGin+is%3Aopen+-user%3AindexGin+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/static/v1?label=Open+PRs&message=31&color=168b83&style=for-the-badge&logo=github&logoColor=white&labelColor=25364a" alt="31 Open PRs" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AindexGin+is%3Amerged+-user%3AindexGin+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/static/v1?label=Merged+PRs&message=37&color=2ea44f&style=for-the-badge&logo=github&logoColor=white&labelColor=25364a" alt="37 Merged PRs" /></a>
+  <a href="https://github.com/search?q=is%3Apr+author%3AindexGin+is%3Aopen+-user%3AindexGin+is%3Apublic&type=pullrequests"><img src="https://img.shields.io/static/v1?label=Open+PRs&message=28&color=168b83&style=for-the-badge&logo=github&logoColor=white&labelColor=25364a" alt="28 Open PRs" /></a>
   <img src="https://img.shields.io/static/v1?label=Upstream+Repos&message=7&color=8250DF&style=for-the-badge&logo=github&logoColor=white&labelColor=25364a" alt="7 Upstream Repos" />
-  <img src="https://img.shields.io/static/v1?label=Upstream+Stars&message=590.2k&color=397ac4&style=for-the-badge&logo=github&logoColor=white&labelColor=25364a" alt="590.2k Upstream Stars" />
+  <img src="https://img.shields.io/static/v1?label=Upstream+Stars&message=590.4k&color=397ac4&style=for-the-badge&logo=github&logoColor=white&labelColor=25364a" alt="590.4k Upstream Stars" />
 </p>
 <!-- AUTO:STATS:END -->
 
@@ -74,14 +74,14 @@
 <!-- AUTO:TABLE:START -->
 | Project | ★ | Language | Merged |
 | :--- | ---: | :--- | ---: |
-| <img src="https://avatars.githubusercontent.com/u/45487711?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`n8n-io/n8n`](https://github.com/n8n-io/n8n)<br><sub>Fair-code workflow automation platform with native AI capabilities. Combine visual building…</sub> | 214.6k | <img src="https://img.shields.io/static/v1?label=&message=TypeScript&color=3178c6&style=flat-square&logo=typescript&logoColor=white" alt="TypeScript " /> | [5](https://github.com/n8n-io/n8n/pulls?q=is%3Apr+is%3Amerged+author%3AindexGin) |
-| <img src="https://avatars.githubusercontent.com/u/127165244?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`langgenius/dify`](https://github.com/langgenius/dify)<br><sub>Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one…</sub> | 163.3k | <img src="https://img.shields.io/static/v1?label=&message=Python&color=3572A5&style=flat-square&logo=python&logoColor=white" alt="Python " /> | [7](https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3AindexGin) |
+| <img src="https://avatars.githubusercontent.com/u/45487711?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`n8n-io/n8n`](https://github.com/n8n-io/n8n)<br><sub>Fair-code workflow automation platform with native AI capabilities. Combine visual building…</sub> | 214.7k | <img src="https://img.shields.io/static/v1?label=&message=TypeScript&color=3178c6&style=flat-square&logo=typescript&logoColor=white" alt="TypeScript " /> | [5](https://github.com/n8n-io/n8n/pulls?q=is%3Apr+is%3Amerged+author%3AindexGin) |
+| <img src="https://avatars.githubusercontent.com/u/127165244?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`langgenius/dify`](https://github.com/langgenius/dify)<br><sub>Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one…</sub> | 163.4k | <img src="https://img.shields.io/static/v1?label=&message=Python&color=3572A5&style=flat-square&logo=python&logoColor=white" alt="Python " /> | [7](https://github.com/langgenius/dify/pulls?q=is%3Apr+is%3Amerged+author%3AindexGin) |
 | <img src="https://avatars.githubusercontent.com/u/4158466?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`bytedance/deer-flow`](https://github.com/bytedance/deer-flow)<br><sub>An open-source long-horizon SuperAgent harness that researches, codes, and creates. With…</sub> | 86.6k | <img src="https://img.shields.io/static/v1?label=&message=Python&color=3572A5&style=flat-square&logo=python&logoColor=white" alt="Python " /> | [4](https://github.com/bytedance/deer-flow/pulls?q=is%3Apr+is%3Amerged+author%3AindexGin) |
 | <img src="https://avatars.githubusercontent.com/u/104874993?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`agno-agi/agno`](https://github.com/agno-agi/agno)<br><sub>The proactive agent platform</sub> | 43.6k | <img src="https://img.shields.io/static/v1?label=&message=Python&color=3572A5&style=flat-square&logo=python&logoColor=white" alt="Python " /> | [1](https://github.com/agno-agi/agno/pulls?q=is%3Apr+is%3Amerged+author%3AindexGin) |
 | <img src="https://avatars.githubusercontent.com/u/211762292?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`agentscope-ai/agentscope`](https://github.com/agentscope-ai/agentscope)<br><sub>Build and run agents you can see, understand and trust.</sub> | 37.8k | <img src="https://img.shields.io/static/v1?label=&message=Python&color=3572A5&style=flat-square&logo=python&logoColor=white" alt="Python " /> | [17](https://github.com/agentscope-ai/agentscope/pulls?q=is%3Apr+is%3Amerged+author%3AindexGin) |
-| <details><summary>… and 2 more</summary><br><img src="https://avatars.githubusercontent.com/u/141221163?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code)<br><sub>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents,…</sub> · 1 merged<br><img src="https://avatars.githubusercontent.com/u/7353520?s=48&u=df8a3f06ba8f55ae1967a3e2d5ed882903a4e330&v=4" width="24" height="24" alt="" />&nbsp;[`Kludex/starlette`](https://github.com/Kludex/starlette)<br><sub>The little ASGI framework that shines. 🌟</sub> · 1 merged</details> | 44.3k | — | 2 |
+| <details><summary>… and 2 more</summary><br><img src="https://avatars.githubusercontent.com/u/141221163?s=48&v=4" width="24" height="24" alt="" />&nbsp;[`QwenLM/qwen-code`](https://github.com/QwenLM/qwen-code)<br><sub>Open-source AI coding agent for terminal, IDE, desktop, browser &amp; chat — MCP, subagents,…</sub> · 2 merged<br><img src="https://avatars.githubusercontent.com/u/7353520?s=48&u=df8a3f06ba8f55ae1967a3e2d5ed882903a4e330&v=4" width="24" height="24" alt="" />&nbsp;[`Kludex/starlette`](https://github.com/Kludex/starlette)<br><sub>The little ASGI framework that shines. 🌟</sub> · 1 merged</details> | 44.3k | — | 3 |
 
-<sub>Public merged PRs in upstream projects with 1,000+ stars. Stars belong to the projects. Counts link to the merged PRs. Updated daily · 2026-12-19 UTC.</sub>
+<sub>Public merged PRs in upstream projects with 1,000+ stars. Stars belong to the projects. Counts link to the merged PRs. Updated daily · 2026-12-20 UTC.</sub>
 <!-- AUTO:TABLE:END -->
 
 </details>
@@ -98,8 +98,8 @@
 
 <!-- AUTO:ACTIVITY:START -->
 <p align="center">
-  <img src="https://img.shields.io/static/v1?label=Contributions&message=339&color=8250DF&style=for-the-badge&logo=github&logoColor=white" alt="339 Contributions" />
-  <img src="https://img.shields.io/static/v1?label=Commits&message=103&color=8250DF&style=for-the-badge&logo=git&logoColor=white" alt="103 Commits" />
+  <img src="https://img.shields.io/static/v1?label=Contributions&message=335&color=8250DF&style=for-the-badge&logo=github&logoColor=white" alt="335 Contributions" />
+  <img src="https://img.shields.io/static/v1?label=Commits&message=100&color=8250DF&style=for-the-badge&logo=git&logoColor=white" alt="100 Commits" />
   <img src="https://img.shields.io/static/v1?label=Commit+repositories&message=12&color=8250DF&style=for-the-badge&logo=github&logoColor=white" alt="12 Commit repositories" />
 </p>
 <!-- AUTO:ACTIVITY:END -->
